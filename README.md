@@ -36,6 +36,7 @@ I am a passionate programmer with experience across multiple domains, specializi
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| **[SmartReceipt](https://github.com/IbroCalculus/SmartReceipt)** | full-stack automated expense tracker that leverages AI to simplify financial management.. | `Python` `FastAPI` `Flutter` `Dart` |
 | **[greydo](https://github.com/IbroCalculus/greydo)** | A feature-rich Flutter Todo List application for managing daily tasks. | `Flutter` `Dart` |
 | **[QuoteGenerator](https://github.com/IbroCalculus/QuoteGenerator)** | Android mobile app that fetches and displays inspirational quotes using ZenQuotes API. | `Kotlin` `Android XML` |
 | **[quizzerly](https://github.com/IbroCalculus/quizzerly)** | Interactive Quiz App built with Flutter. | `Flutter` `Dart` |
