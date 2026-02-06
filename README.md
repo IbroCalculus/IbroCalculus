@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=Ibrahim%20Suleiman&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer&descAlignY=51&descAlign=62" alt="Ibrahim Suleiman Header" width="100%"/>
 </div>
 
-### 🚀 Software Engineer | Mobile Developer (Flutter/Kotlin) | Python Enthusiast
+### 🚀 Software Engineer | Mobile Developer (Flutter/Kotlin) | Python Develper
 
 I am a passionate programmer with experience across multiple domains, specializing in **Mobile Application Development** and **Backend Systems**. I love building efficient, user-friendly applications and exploring new technologies.
 
